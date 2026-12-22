@@ -25,9 +25,9 @@
         <h2>Send me a message!</h2>
         <p>Pick a gift:</p>
         <div id="picker">
-            <label><input type="radio" name="gift" value="gift1.png" checked><img src="blue.png" alt="Gift 1"></label>
-            <label><input type="radio" name="gift" value="gift2.png"><img src="green.png" alt="Gift 2"></label>
-            <label><input type="radio" name="gift" value="gift3.png"><img src="purple.png" alt="Gift 3"></label>
+            <label><input type="radio" name="gift" value="blue.png" checked><img src="blue.png" alt="Gift 1"></label>
+            <label><input type="radio" name="gift" value="green.png"><img src="green.png" alt="Gift 2"></label>
+            <label><input type="radio" name="gift" value="purple.png"><img src="purple.png" alt="Gift 3"></label>
         </div>
         <label for="nameInput">your name</label>
 <input id="nameInput" type="text" maxlength="30" required>
@@ -46,15 +46,23 @@
     <p id="readName" class="note"></p>
     <button id="closeButton" class="outline">close</button>
 </dialog>
-    <div id="tree" style="background-color: rgba(0, 255, 255, 0.158);">
+    <div id="tree" style="background-color: rgba(0, 255, 255, 0.05);">
         <div class="frame-swap" id="treeImg">
   <img src="tree1.png" alt="Frame 1" class="bottom-frame">
   <img src="tree2.png" alt="Frame 2" class="top-frame">
 </div>
 </div>
 <button id="hangButton">leave me a gift!</button>
-<button id="cancelButton" class="outline" hidden>cancel :[</button>
-    </body>
+<button id="cancelButton" class="outline" hidden>cancel :[</button>  <br>
+<audio controls loop autoplay preload="metadata" class="audio">
+  <source src="bombinsound-christmas-celebration-event-christmas-preparations-637688.mp3" type="audio/ogg" />
+  Your browser doesn't support HTML5 audio.
+</audio>
+<audio controls loop autoplay preload="metadata" class="audio">
+  <source src="king_of_the_christmas-fireplace-loop-original-noise-178209.mp3" type="audio/ogg" />
+  Your browser doesn't support HTML5 audio.
+</audio>
+</body>
     <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
 <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
     <script src="script.js"></script>

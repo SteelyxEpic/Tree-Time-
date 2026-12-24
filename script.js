@@ -95,24 +95,24 @@ tree.addEventListener("click", function (event) {
     writeBox.showModal();
 });
 
-form.addEventListener("submit", function (event) {
+form.addEventListener("submit", async (event) => {
     event.preventDefault();
     const picture = form.querySelector("input[name='gift']:checked").value;
         const name = nameInput.value.trim();
         const message = messageInput.value.trim();
  
-    notebook.push({
+    await notebook.push({
         name: nameInput.value.trim(),
         message: messageInput.value.trim(),
         picture: picture,
         x: tapX,
         y: tapY
     });
-    fetch("https://christmas-slack-bot.vercel.app", {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ name, message }),
-});
+    await fetch("https://christmas-slack-bot.vercel.app/gift", {
+    method: "POST",
+    headers: { "Content-Type": "application/json" },
+    body: JSON.stringify({ name, message }),
+  });
     messageInput.value = "";
     writeBox.close();
 });

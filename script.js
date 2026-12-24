@@ -106,7 +106,11 @@ form.addEventListener("submit", function (event) {
         x: tapX,
         y: tapY
     });
- 
+    fetch("https://christmas-slack-bot.vercel.app", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ name, message }),
+});
     messageInput.value = "";
     writeBox.close();
 });

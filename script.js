@@ -98,6 +98,8 @@ tree.addEventListener("click", function (event) {
 form.addEventListener("submit", function (event) {
     event.preventDefault();
     const picture = form.querySelector("input[name='gift']:checked").value;
+        const name = nameInput.value.trim();
+        const message = messageInput.value.trim();
  
     notebook.push({
         name: nameInput.value.trim(),
